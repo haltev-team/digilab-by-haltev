@@ -460,6 +460,62 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         techStack: ["Responsive Web", "HTML/CSS", "JavaScript", "Vercel"],
         serviceSlug: "build-applications",
     },
+    {
+        id: "p10",
+        slug: "display-car-haltev",
+        clientName: "PT Sinar Oto Sumatera",
+        title: "Display Car Showroom Website",
+        subtitle: "A clean car showroom website to showcase vehicle inventory.",
+        category: "Web Platform",
+        tags: ["OTOMOTIF", "Showroom", "Landing Page"],
+        platforms: ["web"],
+        liveUrl: "https://display-car-haltev.vercel.app/",
+        image: "/images/portfolio_display_car_1795856883400.png",
+        year: "2026",
+        industry: "Otomotif Sumatera",
+        impactMetric: "One page to showcase all available cars",
+        overview:
+            "PT Sinar Oto Sumatera is a car dealership based in Medan, North Sumatra. They needed a simple website to display their vehicle inventory so customers can browse available cars online before visiting the showroom.",
+        challenge:
+            "Most inquiries came through phone calls and walk-ins. Prospective buyers had no single place to see the car listings, photos, and specs, which slowed down the sales process.",
+        solution:
+            "We built a mobile-friendly showroom website with car listings, photo galleries, and detailed specs for each vehicle. Customers can browse the inventory and contact the dealer directly via WhatsApp.",
+        outcomes: [
+            "A single page that displays all available cars with photos and specs",
+            "Car listings are easy to browse on mobile phones",
+            "Direct WhatsApp contact for quicker sales inquiries",
+        ],
+        techStack: ["Responsive Web", "HTML/CSS", "JavaScript", "Vercel"],
+        serviceSlug: "build-applications",
+    },
+    {
+        id: "p11",
+        slug: "haltev-otomotif",
+        clientName: "CV Bahtera Motor Sulawesi",
+        title: "Automotive Dealer Portal",
+        subtitle: "A dealer login portal for managing automotive inventory.",
+        category: "Web Platform",
+        tags: ["OTOMOTIF", "Sistem Dealer", "Portal"],
+        platforms: ["web"],
+        liveUrl: "https://haltev-otomotif.vercel.app/login",
+        image: "/images/portfolio_otomotif_portal_1795856883500.png",
+        year: "2026",
+        industry: "Otomotif Sulawesi",
+        impactMetric: "Secure dealer access to inventory management",
+        overview:
+            "CV Bahtera Motor Sulawesi is an automotive dealer based in Makassar, South Sulawesi. They needed a login portal where their sales team can access and manage vehicle inventory and customer leads online.",
+        challenge:
+            "Inventory data was kept on paper and spreadsheets, making it hard for the sales team to check stock and follow up with customers quickly.",
+        solution:
+            "We created a dealer portal with a secure login, vehicle inventory management, and customer lead tracking. The sales team can now check stock and update customer information from any device.",
+        outcomes: [
+            "Secure login portal for the sales team",
+            "Vehicle inventory accessible online from any device",
+            "Faster customer follow-up with digital lead tracking",
+        ],
+        techStack: ["Responsive Web", "HTML/CSS", "JavaScript", "Vercel"],
+        serviceSlug: "build-applications",
+    },
 ];
 
 /** Add only real, client-approved quotes. The home page hides the section while this is empty. */

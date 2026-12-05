@@ -74,6 +74,42 @@ const PROJECTS_ID: Record<string, ProjectTranslation> = {
             "Kontak, jam buka, dan peta lokasi dalam satu tempat",
         ],
     },
+    "display-car-haltev": {
+        title: "Website Showroom Mobil Display Car",
+        subtitle: "Website showroom yang bersih untuk menampilkan inventaris kendaraan.",
+        tags: ["OTOMOTIF", "Showroom", "Landing Page"],
+        industry: "Otomotif Sumatera",
+        impactMetric: "Satu halaman untuk menampilkan semua mobil yang tersedia",
+        overview:
+            "PT Sinar Oto Sumatera adalah sebuah dealer mobil yang berbasis di Medan, Sumatera Utara. Mereka membutuhkan website sederhana untuk menampilkan inventaris kendaraan mereka sehingga pelanggan dapat meninjau mobil yang tersedia secara online sebelum datang ke showroom.",
+        challenge:
+            "Sebagian besar pertanyaan datang melalui telepon dan kunjungan langsung. Calon pembeli tidak punya satu tempat untuk melihat daftar mobil, foto, dan spesifikasi, sehingga mempersalahkan proses penjualan.",
+        solution:
+            "Kami membangun website showroom yang ramah ponsel dengan daftar mobil, galeri foto, dan spesifikasi detail untuk setiap kendaraan. Pelanggan dapat meninjau inventaris dan menghubungi dealer langsung melalui WhatsApp.",
+        outcomes: [
+            "Satu halaman yang menampilkan semua mobil yang tersedia dengan foto dan spesifikasi",
+            "Daftar mobil mudah ditelusuri di ponsel",
+            "Kontak langsung lewat WhatsApp untuk pertanyaan penjualan yang lebih cepat",
+        ],
+    },
+    "haltev-otomotif": {
+        title: "Portal Dealer Otomotif",
+        subtitle: "Portal login dealer untuk mengelola inventaris otomotif.",
+        tags: ["OTOMOTIF", "Sistem Dealer", "Portal"],
+        industry: "Otomotif Sulawesi",
+        impactMetric: "Akses dealer yang aman untuk manajemen inventaris",
+        overview:
+            "CV Bahtera Motor Sulawesi adalah dealer otomotif yang berbasis di Makassar, Sulawesi Selatan. Mereka membutuhkan portal login tempat tim penjualan dapat mengakses dan mengelola inventaris kendaraan serta calon pelanggan secara online.",
+        challenge:
+            "Data inventaris disimpan di kertas dan spreadsheet, sehingga sulit bagi tim penjualan untuk memeriksa stok dan menutup calon pelanggan dengan cepat.",
+        solution:
+            "Kami membuat portal dealer dengan login aman, manajemen inventaris kendaraan, dan pelacakan calon pelanggan. Tim penjualan sekarang dapat memeriksa stok dan memperbarui informasi pelanggan dari mana saja.",
+        outcomes: [
+            "Portal login yang aman bagi tim penjualan",
+            "Inventaris kendaraan dapat diakses secara online dari setiap perangkat",
+            "Penanganan pelanggan yang lebih cepat dengan pelacakan calon pelanggan digital",
+        ],
+    },
 };
 
 const TESTIMONIALS_ID: Record<string, Pick<TestimonialItem, "role" | "quote">> = {};
