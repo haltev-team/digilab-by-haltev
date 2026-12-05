@@ -37,18 +37,6 @@ export function ServiceIcon({ slug, className = 'w-12 h-12' }: { slug: ServiceSl
           <path d="M29 30L26.5 32.5L29 35M35 30L37.5 32.5L35 35" stroke="#0066FF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       );
-    case 'tech-training-consulting':
-      return (
-        <svg viewBox="0 0 64 64" fill="none" className={className} aria-hidden="true">
-          <circle cx="32" cy="25" r="14" stroke="#00C2FF" strokeWidth="1.5" strokeDasharray="3 3" />
-          <path d="M32 13C26.48 13 22 17.48 22 23C22 26.8 24.1 30.1 27.2 31.8V36H36.8V31.8C39.9 30.1 42 26.8 42 23C42 17.48 37.52 13 32 13Z" fill="#FFD166" stroke="#14171A" strokeWidth="2.4" strokeLinejoin="round" />
-          <path d="M28 40H36" stroke="#14171A" strokeWidth="2.4" strokeLinecap="round" />
-          <path d="M18 48H39L48 42" stroke="#14171A" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
-          <circle cx="16" cy="24" r="2.5" fill="#0066FF" />
-          <circle cx="48" cy="24" r="2.5" fill="#FF7A59" />
-          <circle cx="32" cy="9" r="2.5" fill="#00C2FF" />
-        </svg>
-      );
   }
 }
 

@@ -96,16 +96,16 @@ const TEAM_ID: Record<string, Partial<Pick<TeamMember, "role" | "experience">>> 
 const SITE_ID = {
     tagline: "Kami membantu Anda dalam membangun produk digital yang dibutuhkan bisnis Anda",
     heroDescription:
-        "Haltev membantu perusahaan tumbuh bersama teknologi. Kami mengadakan pelatihan IT yang praktis, memberi saran teknologi yang jujur, serta mendesain, membuat, dan meredesign aplikasi dan website yang nyaman dipakai.",
+        "Haltev membantu perusahaan tumbuh bersama teknologi. Kami memberi saran teknologi yang jujur, serta mendesain, membuat, dan meredesign aplikasi dan website yang nyaman dipakai.",
     footerStatement:
-        "Kami ingin setiap klien sukses dalam jangka panjang, lewat pelatihan yang bermutu, saran yang jujur, dan produk digital yang benar-benar bekerja.",
+        "Kami ingin setiap klien sukses dalam jangka panjang, lewat saran yang jujur dan produk digital yang benar-benar bekerja.",
     hqTitle: "Kantor Pusat - Jakarta Selatan",
     whatsappPrefill:
-        "Halo Digilab by Haltev, saya ingin berdiskusi tentang pelatihan IT, konsultasi teknologi, atau pembuatan produk digital.",
+        "Halo Digilab by Haltev, saya ingin berdiskusi tentang konsultasi teknologi, atau pembuatan produk digital.",
 };
 
 const SITE_EN_PREFILL =
-    "Hello Digilab by Haltev, I would like to talk about IT training, technology consulting, or building a digital product.";
+    "Hello Digilab by Haltev, I would like to talk about technology consulting, or building a digital product.";
 
 export function localizeProject(project: PortfolioProject, lang: Lang): PortfolioProject {
     if (lang === "en") return project;

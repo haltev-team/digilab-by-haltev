@@ -25,7 +25,7 @@ export default function PortfolioRoutePage() {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: 'Digilab by Haltev Portfolio & Case Studies',
-    description: 'Projects by Digilab by Haltev across training, fintech, healthcare, logistics, retail, and small businesses.',
+    description: 'Projects by Digilab by Haltev across fintech, healthcare, logistics, retail, and small businesses.',
     mainEntity: {
       '@type': 'ItemList',
       itemListElement: PORTFOLIO_PROJECTS.map((project, index) => ({

@@ -26,7 +26,6 @@ export async function generateMetadata(): Promise<Metadata> {
       'mobile app development Indonesia',
       'web platform development',
       'UI/UX product design',
-      'IT training Indonesia',
       'technology consulting',
       'application redesign',
       'enterprise AI solutions',

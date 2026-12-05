@@ -1,7 +1,6 @@
 export type PlatformType = "android" | "ios" | "web";
 
 export type ServiceSlug =
-    | "tech-training-consulting"
     | "product-design"
     | "build-applications"
     | "redesign-applications";
@@ -93,11 +92,11 @@ export const SITE_CONFIG = {
     brandShort: "Digilab",
     brandSub: "by Haltev",
     logoSrc: "/assets/aistudio/haltev_55282220.png",
-    tagline: "We train your team and build the digital products your business needs",
+    tagline: "We build the digital products your business needs",
     heroDescription:
-        "Haltev helps companies grow with technology. We run practical IT training, give honest technology advice, and design, build, or redesign apps and websites that people enjoy using.",
+        "Haltev helps companies grow with technology. We give honest technology advice, and design, build, or redesign apps and websites that people enjoy using.",
     footerStatement:
-        "We want every client to succeed for the long run, through good training, honest advice, and digital products that truly work.",
+        "We want every client to succeed for the long run, through honest advice and digital products that truly work.",
     contact: {
         hqTitle: "HQ - Jakarta Selatan",
         addressLine1: "Jl. Kemang Raya No. 48, Bangka,",
@@ -117,78 +116,6 @@ export const SITE_CONFIG = {
 };
 
 export const SERVICES: ServiceItem[] = [
-    {
-        slug: "tech-training-consulting",
-        title: "IT Training & Tech Consulting",
-        shortTitle: "IT Training & Consulting",
-        summary:
-            "Our main service. We train your team with hands-on IT classes and help you choose the right technology for your business.",
-        description:
-            "Haltev started as an IT training and consulting company, and it is still what we do best. We teach individuals and company teams through real projects, not just theory. We also sit down with your leaders to plan systems, choose the right tools, and start using AI the right way.",
-        deliverables: [
-            "IT training and bootcamps for your team",
-            "Advice on technology and system design",
-            "Step-by-step digital transformation plans",
-            "AI workshops for your business",
-        ],
-        techStack: ["Web & Mobile Development", "Cloud & DevOps", "Data & AI", "UI/UX", "Agile Delivery"],
-        process: [
-            {
-                step: "01",
-                title: "Understand your needs",
-                detail: "We learn what your team can already do and where your business wants to go.",
-            },
-            {
-                step: "02",
-                title: "Plan the program",
-                detail: "We design the classes or advice sessions around your real, day-to-day work.",
-            },
-            {
-                step: "03",
-                title: "Learn by doing",
-                detail: "Live classes, guided practice, mentoring, and focused consulting sessions.",
-            },
-            {
-                step: "04",
-                title: "Review and next steps",
-                detail: "We check progress, hand out certificates, and plan what comes next.",
-            },
-        ],
-        metricsHighlight: "Hands-on training led by people who work in the industry every day.",
-        id: {
-            title: "Memberikan Solusi dan Konsultasi Teknologi",
-            shortTitle: "Pelatihan IT & Konsultasi",
-            summary:
-                "Layanan utama kami. Kami melatih tim Anda lewat kelas IT yang praktis dan membantu memilih teknologi yang tepat untuk bisnis Anda.",
-            description:
-                "Haltev berawal sebagai perusahaan pelatihan IT dan konsultasi, dan sampai sekarang itulah keahlian utama kami. Kami mengajar individu maupun tim perusahaan lewat proyek nyata, bukan sekadar teori. Kami juga duduk bersama pimpinan Anda untuk merencanakan sistem, memilih alat yang tepat, dan mulai memakai AI dengan benar.",
-            deliverables: [
-                "Pelatihan IT dan bootcamp untuk tim Anda",
-                "Saran teknologi dan rancangan sistem",
-                "Rencana transformasi digital langkah demi langkah",
-                "Workshop AI untuk bisnis Anda",
-            ],
-            process: [
-                {
-                    title: "Memahami kebutuhan",
-                    detail: "Kami mempelajari kemampuan tim Anda saat ini dan arah tujuan bisnis Anda.",
-                },
-                {
-                    title: "Menyusun program",
-                    detail: "Kami merancang kelas atau sesi konsultasi sesuai pekerjaan Anda sehari-hari.",
-                },
-                {
-                    title: "Belajar sambil praktik",
-                    detail: "Kelas langsung, praktik terbimbing, mentoring, dan sesi konsultasi yang terfokus.",
-                },
-                {
-                    title: "Evaluasi dan langkah lanjut",
-                    detail: "Kami cek perkembangannya, memberikan sertifikat, dan merencanakan langkah berikutnya.",
-                },
-            ],
-            metricsHighlight: "Pelatihan praktis yang dipandu langsung oleh praktisi industri.",
-        },
-    },
     {
         slug: "product-design",
         title: "Product Design (UI/UX)",

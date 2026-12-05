@@ -22,7 +22,7 @@ const en = {
     closeMenu: 'Close menu',
     menuTitle: 'How can we help you?',
     menuBody:
-      'We train your team, give technology advice, and design, build, or redesign apps. Pick a service to see how it works.',
+      'We give technology advice, and design, build, or redesign apps. Pick a service to see how it works.',
     language: 'Language',
     logoAlt: 'Digilab by Haltev logo',
   },
@@ -41,7 +41,7 @@ const en = {
     trust: 'Trusted by leading companies across Indonesia',
     buildTitle: 'How can we help you today?',
     buildBody:
-      'Our trainers, consultants, designers, and engineers help your team learn new skills and your business launch digital products that work.',
+      'Our consultants, designers, and engineers help your business launch digital products that work.',
     discover: 'Learn more',
     preview: 'See this service',
     impactTitle: 'Years of experience and hundreds of projects, so your results last.',
@@ -66,7 +66,7 @@ const en = {
     eyebrow: 'About Digilab by Haltev',
     title: 'We help people and businesses grow with technology.',
     body:
-      'Haltev is an IT training and technology consulting company based in Jakarta. Besides training and consulting, our team of engineers, designers, and mentors also designs apps (UI/UX), builds new applications, and redesigns existing ones.',
+      'Haltev is a technology consulting company based in Jakarta. Besides consulting, our team of engineers, designers, and mentors also designs apps (UI/UX), builds new applications, and redesigns existing ones.',
     imageAlt: 'The Digilab by Haltev office in Jakarta',
     principlesTitle: 'What we believe in',
     principles: [
@@ -95,7 +95,7 @@ const en = {
     eyebrow: 'Free consultation',
     title: 'Tell us what you need.',
     body:
-      'Training, consulting, design, or a new app: share your goals and our team will reply within one business day.',
+      'Consulting, design, or a new app: share your goals and our team will reply within one business day.',
     whatsapp: 'Chat with us on WhatsApp',
     thanks: 'Thank you, {name}! We got your message.',
     loggedPrefix: 'We have received your request for',
@@ -112,7 +112,7 @@ const en = {
     service: 'What do you need?',
     budgetRange: 'Estimated budget',
     brief: 'Tell us about your project',
-    briefPh: 'What do you want to achieve, by when, and what do you need? (training, consulting, UI/UX, website, iOS, Android)',
+    briefPh: 'What do you want to achieve, by when, and what do you need? (consulting, UI/UX, website, iOS, Android)',
     submit: 'Send message',
     budgetOptions: [
       'Under $15,000',
@@ -132,17 +132,17 @@ const en = {
   },
   services: {
     eyebrow: 'Our services',
-    titleStart: 'Training and digital solutions that help your business',
+    titleStart: 'Digital solutions that help your business',
     titleAccent: 'grow.',
     body:
-      'Haltev is an IT training and technology consulting company. We train your team and help you make smart technology choices. We also design, build, and redesign apps, so your people and your products grow together.',
+      'Haltev is a technology consulting company. We help you make smart technology choices. We also design, build, and redesign apps, so your people and your products grow together.',
     discuss: 'Talk about your project',
     explore: 'See our services',
     imageAlt: 'The Digilab team working on a digital product',
-    badgeTitle: 'Training first, building alongside',
-    badgeSub: 'IT training, consulting, UI/UX, and apps.',
+    badgeTitle: 'Building what your business needs',
+    badgeSub: 'Consulting, UI/UX, and apps.',
     floatTitle: 'Learn & Build',
-    floatSub: 'Your IT training and tech consulting partner',
+    floatSub: 'Your tech consulting partner',
     capEyebrow: 'What we offer',
     capTitle: 'Everything you need to learn, build, and improve',
     capBody: 'Choose a service to see how we can help your business.',
@@ -187,7 +187,7 @@ const en = {
   portfolio: {
     title: 'Our work',
     body:
-      'See how Digilab by Haltev helps companies and small businesses (UMKM) across Indonesia, from IT training and consulting to UI/UX design, new apps, and redesigns.',
+      'See how Digilab by Haltev helps companies and small businesses (UMKM) across Indonesia, from UI/UX design, new apps, and redesigns.',
     filterLabel: 'Filter projects by category',
     all: 'All',
     searchLabel: 'Search projects by name, industry, or technology',
@@ -257,7 +257,7 @@ const id: Dictionary = {
     closeMenu: 'Tutup menu',
     menuTitle: 'Apa yang bisa kami bantu?',
     menuBody:
-      'Kami melatih tim Anda, memberi saran teknologi, serta mendesain, membuat, dan meredesign aplikasi. Pilih layanan untuk melihat detailnya.',
+      'Kami memberi saran teknologi, serta mendesain, membuat, dan meredesign aplikasi. Pilih layanan untuk melihat detailnya.',
     language: 'Bahasa',
     logoAlt: 'Logo Digilab by Haltev',
   },
@@ -276,7 +276,7 @@ const id: Dictionary = {
     trust: 'Dipercaya perusahaan-perusahaan terkemuka di Indonesia',
     buildTitle: 'Apa yang bisa kami bantu hari ini?',
     buildBody:
-      'Trainer, konsultan, desainer, dan engineer kami membantu tim Anda menguasai keterampilan baru dan bisnis Anda meluncurkan produk digital yang benar-benar bekerja.',
+      'Konsultan, desainer, dan engineer kami membantu bisnis Anda meluncurkan produk digital yang benar-benar bekerja.',
     discover: 'Selengkapnya',
     preview: 'Lihat layanan ini',
     impactTitle: 'Pengalaman bertahun-tahun dan ratusan proyek, agar hasilnya bertahan lama.',
@@ -301,7 +301,7 @@ const id: Dictionary = {
     eyebrow: 'Tentang Digilab by Haltev',
     title: 'Kami membantu orang dan bisnis tumbuh bersama teknologi.',
     body:
-      'Haltev adalah perusahaan pelatihan IT dan konsultasi teknologi yang berbasis di Jakarta. Selain pelatihan dan konsultasi, tim engineer, desainer, dan mentor kami juga mendesain aplikasi (UI/UX), membuat aplikasi baru, dan meredesign aplikasi yang sudah ada.',
+      'Haltev adalah perusahaan konsultasi teknologi yang berbasis di Jakarta. Selain konsultasi, tim engineer, desainer, dan mentor kami juga mendesain aplikasi (UI/UX), membuat aplikasi baru, dan meredesign aplikasi yang sudah ada.',
     imageAlt: 'Kantor Digilab by Haltev di Jakarta',
     principlesTitle: 'Yang kami pegang',
     principles: [
@@ -330,7 +330,7 @@ const id: Dictionary = {
     eyebrow: 'Konsultasi gratis',
     title: 'Ceritakan kebutuhan Anda.',
     body:
-      'Pelatihan, konsultasi, desain, atau aplikasi baru: ceritakan tujuan Anda dan tim kami akan membalas dalam satu hari kerja.',
+      'Konsultasi, desain, atau aplikasi baru: ceritakan tujuan Anda dan tim kami akan membalas dalam satu hari kerja.',
     whatsapp: 'Chat kami lewat WhatsApp',
     thanks: 'Terima kasih, {name}! Pesan Anda sudah kami terima.',
     loggedPrefix: 'Kami sudah menerima permintaan dari',
@@ -347,7 +347,7 @@ const id: Dictionary = {
     service: 'Apa yang Anda butuhkan?',
     budgetRange: 'Perkiraan anggaran',
     brief: 'Ceritakan proyek Anda',
-    briefPh: 'Apa yang ingin dicapai, kapan targetnya, dan apa yang dibutuhkan? (pelatihan, konsultasi, UI/UX, website, iOS, Android)',
+    briefPh: 'Apa yang ingin dicapai, kapan targetnya, dan apa yang dibutuhkan? (konsultasi, UI/UX, website, iOS, Android)',
     submit: 'Kirim pesan',
     budgetOptions: [
       'Di bawah $15.000',
@@ -367,17 +367,17 @@ const id: Dictionary = {
   },
   services: {
     eyebrow: 'Layanan kami',
-    titleStart: 'Pelatihan dan solusi digital yang membantu bisnis Anda',
+    titleStart: 'Solusi digital yang membantu bisnis Anda',
     titleAccent: 'tumbuh.',
     body:
-      'Haltev adalah perusahaan pelatihan IT dan konsultasi teknologi. Kami melatih tim Anda dan membantu Anda memilih teknologi yang tepat. Kami juga mendesain, membuat, dan meredesign aplikasi, agar tim dan produk Anda tumbuh bersama.',
+      'Haltev adalah perusahaan konsultasi teknologi. Kami membantu Anda memilih teknologi yang tepat. Kami juga mendesain, membuat, dan meredesign aplikasi, agar tim dan produk Anda tumbuh bersama.',
     discuss: 'Diskusikan proyek Anda',
     explore: 'Lihat layanan',
     imageAlt: 'Tim Digilab sedang mengerjakan produk digital',
-    badgeTitle: 'Pelatihan yang utama, membangun bersama',
-    badgeSub: 'Pelatihan IT, konsultasi, UI/UX, dan aplikasi.',
+    badgeTitle: 'Membangun apa yang dibutuhkan bisnis Anda',
+    badgeSub: 'Konsultasi, UI/UX, dan aplikasi.',
     floatTitle: 'Belajar & Bangun',
-    floatSub: 'Mitra pelatihan IT dan konsultasi teknologi Anda',
+    floatSub: 'Mitra konsultasi teknologi Anda',
     capEyebrow: 'Yang kami tawarkan',
     capTitle: 'Semua yang Anda butuhkan untuk belajar, membangun, dan berkembang',
     capBody: 'Pilih layanan untuk melihat bagaimana kami bisa membantu bisnis Anda.',
@@ -422,7 +422,7 @@ const id: Dictionary = {
   portfolio: {
     title: 'Karya kami',
     body:
-      'Lihat bagaimana Digilab by Haltev membantu perusahaan dan UMKM di seluruh Indonesia, mulai dari pelatihan IT dan konsultasi hingga desain UI/UX, aplikasi baru, dan redesign.',
+      'Lihat bagaimana Digilab by Haltev membantu perusahaan dan UMKM di seluruh Indonesia, mulai dari desain UI/UX, aplikasi baru, dan redesign.',
     filterLabel: 'Filter proyek berdasarkan kategori',
     all: 'Semua',
     searchLabel: 'Cari proyek berdasarkan nama, industri, atau teknologi',

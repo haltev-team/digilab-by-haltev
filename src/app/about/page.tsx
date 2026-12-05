@@ -26,7 +26,7 @@ export default function AboutRoutePage() {
     '@type': 'AboutPage',
     name: 'About Digilab by Haltev',
     description:
-      'IT training and technology consulting company in Jakarta that also designs, builds, and redesigns apps and websites.',
+      'A technology consulting company in Jakarta that also designs, builds, and redesigns apps and websites.',
   };
 
   return (
