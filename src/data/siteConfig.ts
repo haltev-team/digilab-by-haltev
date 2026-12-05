@@ -385,6 +385,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         category: "Web Platform",
         tags: ["UMKM", "Food & Bakery", "Landing Page"],
         platforms: ["web"],
+        image: "/images/portfolio_roti_tulus.jpg",
         visualVariant: "landing",
         liveUrl: "https://roti-tulus.vercel.app/",
         year: "2026",
